@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MK Watches</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+
+    <nav class="custom-navbar" id="home">
+
+        <a href="#" class="navbar-brand">
+            MK WATCHES
+        </a>
+
+        <button onclick="Change()" type="button" class="toggle-btn">
+            <span id="line1"></span>
+            <span id="line2"></span>
+            <span id="line3"></span>
+        </button>
+
+        <div class="navbar-menu" id="navbar-menu">
+
+            <ul class="navbar-nav">
+                <li><a href="#">HOME</a></li>
+                <li><a href="#products">SHOP</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#Contact">CONTACT</a></li>
+            </ul>
+
+            <div class="search-login">
+
+                <form class="search-box">
+                    <input type="search" placeholder="Search products...">
+                    <button>🔍</button>
+                </form>
+
+                <button class="login" onclick="openLogin()">
+                    Login
+                </button>
+
+            </div>
+        </div>
+
+
+    </nav>
+
+    <section class="login-section" id="login-section">
+
+        <div class="login-container">
+
+            <button type="button" class="close-login" onclick="closeLogin()">×</button>
+
+            <h2>Welcome Back!</h2>
+            <p>Login to your account</p>
+
+            <form>
+
+                <div class="input-group">
+                    <label>Email Address :</label>
+                    <input type="email" id="login-email" placeholder="Enter your email">
+                </div>
+
+                <div class="input-group">
+                    <label>Password :</label>
+                    <input type="password" id="login-password" placeholder="Enter your password">
+                </div>
+
+                <div class="login-options">
+                    <a href="#">Forgot Password?</a>
+                </div>
+
+                <p id="login-error"></p>
+
+                <button type="button" class="login-btn" onclick="LoginSubmit()">
+                    Login
+                </button>
+
+            </form>
+
+            <div class="signup">
+                Don't have an account?
+                <a href="#">Sign Up</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="banner">
+
+        <div class="banner-box">
+            <div id="banner-img" class="banner-img1"></div>
+        </div>
+
+        <div class="banner-box2">
+
+            <div class="small-banner-box">
+                <div class="banner-img1" onclick="img1Click()"></div>
+            </div>
+
+            <div class="small-banner-box">
+                <div class="banner-img2" onclick="img2Click()"></div>
+            </div>
+
+            <div class="small-banner-box">
+                <div class="banner-img3" onclick="img3Click()"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="products">
+
+        <div class="section-heading">
+            <h1>Our Products</h1>
+            <p>Explore Our Latest Collection</p>
+        </div>
+
+        <div id="products-div">
+
+            <div class="product-box">
+
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTeUaEL65nQkE4foQZKeBAMgdZYiZHO1o_0Tn5R83sUStVlpuH0-AgO8mNPCMTc9C_qfbCR3vDBmTlPT8H6tr2FoJAQ9i7eh2Ve4TVdAelpzIV_5tJdawAW&usqp=CAc"
+                    alt="Rolex Daytona 126528LN Geelgoud Zwart 40mm">
+
+                <div class="content">
+                    <h2>Rolex Daytona 126528LN</h2>
+                    <p class="price">€190,582.00</p>
+                    <button type="button">Buy Now</button>
+                </div>
+
+            </div>
+
+            <div class="product-box">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpaVlEnXCf6oS6VjY8Z430GGx9FI0puyHadlfOhIPivw&s=10"
+                    alt="Casio Vintage A-158WA-1Q">
+
+                <div class="content">
+                    <h2>Casio Vintage A-158WA-1Q</h2>
+                    <p class="price">$380.00</p>
+                    <button type="button">Buy Now</button>
+                </div>
+
+            </div>
+
+            <div class="product-box">
+
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRUBBVm02ugL6sMv8UBEfZqb2JH-0w-T2KePmzdf5zdbc2XpjWvMzh4V6D-s5oYt6NrVG2Na90NByYZazIyK8PvsyOYkbMS8c2q8r2_RwmpNp3NAc3jzKQX2sK8-l1SPee8v562fvI&usqp=CAc"
+                    alt="TAG Heuer - Watch Carrera Chronograph">
+
+                <div class="content">
+                    <h2>TAG Heuer - Watch Carrera Chronograph</h2>
+                    <p class="price">€46,000.00</p>
+                    <button type="button">Buy Now</button>
+                </div>
+
+            </div>
+
+            <div class="product-box">
+
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSG1HlvhwGCyxGMeINla9Y8hSov6w06nxFslak7w4hDGJm6eYbvsv9RI6P_KI8gXMvkclLNMj3ZQJc_eDUlvk7Kq3gnrGTer_n2xpBRAqbO&usqp=CAc"
+                    alt="Rolex Submariner Date 16610">
+
+                <div class="content">
+                    <h2>Rolex Submariner Date 16610</h2>
+                    <p class="price">€9,995.00</p>
+                    <button type="button">Buy Now</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about">
+
+        <div class="about-container">
+
+            <div class="about-image">
+                <img src="https://images.openai.com/static-rsc-4/GPd7J16d-Sv0eD-H1eqQX8qWwSwH_34ao-HzLs298YN9gplRpCFAGktY0aUMkVvZmmBAvT0lre-gBzgfxiLMO5gDkKi6jfKeh0-wP_jHi_yPrMf8FjcsEBK4M4oKuqJ8N1WA_gKnnMjjVpULmzFhz9NbFc4cmUbmd0VqLpnDxjxKN8_onsoAgxbURLUWdFlv?purpose=fullsize"
+                    alt="Premium Watch">
+            </div>
+
+            <div class="about-content">
+
+                <span class="about-tag">ABOUT MK WATCHES</span>
+
+                <h1>Timeless Style, <span>Perfect Time</span></h1>
+
+                <p>
+                    Welcome to MK Watches! We believe that a watch
+                    is more than just a timepiece. It represents your
+                    personality, style and confidence.
+                </p>
+
+                <p>
+                    Our collection offers stylish, premium and
+                    high-quality watches designed for every occasion.
+                    Discover the perfect watch that matches your style.
+                </p>
+
+                <div class="about-features">
+
+                    <div class="feature">
+                        <h3>✓ Premium Quality</h3>
+                        <p>High-quality watches</p>
+                    </div>
+
+                    <div class="feature">
+                        <h3>✓ Stylish Design</h3>
+                        <p>Modern and elegant looks</p>
+                    </div>
+
+                    <div class="feature">
+                        <h3>✓ Best Prices</h3>
+                        <p>Affordable collections</p>
+                    </div>
+
+                    <div class="feature">
+                        <h3>✓ Customer Support</h3>
+                        <p>Always here to help</p>
+                    </div>
+
+                </div>
+
+                <a href="#Contact" class="about-btn">Contact Us</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ENQUIRY FORM -->
+
+    <section id="enquiry-box">
+
+        <div class="enquiry-box enquiry-info">
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2851492.142887053!2d74.94040955700575!3d26.493314168331246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2snl!4v1798387991722!5m2!1sen!2snl"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        </div>
+
+        <div class="enquiry-box">
+
+            <div class="enquiry-form">
+
+                <h2>Send Your Enquiry</h2>
+
+                <form action="" id="form">
+
+                    <div class="input-group">
+                        <label for="name">Username :</label>
+                        <input id="name" type="text" placeholder="Enter your name..!">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="mobile">Mobile no. :</label>
+                        <input id="mobile" type="number" placeholder="Enter your mobile number...!">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email :</label>
+                        <input id="email" type="email" placeholder="Enter your email..!">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="address">Address :</label>
+                        <textarea id="address" placeholder="Enter your address...!"></textarea>
+                    </div>
+
+                    <p id="errormsg"></p>
+
+                    <div class="form-buttons">
+
+                        <button type="button" id="signup" onclick="Signup()">
+                            Submit
+                        </button>
+
+                        <button type="button" id="reset" onclick="Reset()">
+                            Reset
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer" id="Contact">
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <h2 class="footer-logo">MK WATCHES</h2>
+
+                <p>
+                    Welcome to our website.
+                    We provide quality products
+                    and the best services for our customers.
+                </p>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li><a href="#">Online Shopping</a></li>
+                    <li><a href="#">Product Details</a></li>
+                    <li><a href="#">Customer Support</a></li>
+                    <li><a href="#">Quality Products</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Contact Us</h3>
+
+                <p>Email: mohitkumawat1311@gmail.com</p>
+                <p>Phone: +91 9079020613</p>
+                <p>Address: Rajasthan, India</p>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <ul id="quick-links"></ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 All Rights Reserved | MK Watches
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
